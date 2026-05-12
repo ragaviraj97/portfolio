@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Professional Portfolio</title>
+    <meta
+      name="description"
+      content="Professional portfolio showcasing projects, certifications, courses, and contact information."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">
+          <span class="logo-mark">&lt;/&gt;</span>
+          <span class="logo-text">RAGAVI R</span>
+        </div>
+        <nav class="nav" id="mainNav">
+          <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-title">Ragavi R</h1>
+            <p class="hero-role">Data Analyst</p>
+            <p class="hero-summary">
+              Data Analyst enthusiast with expertise in SQL, Power BI, Excel, and Python, focused on
+              turning raw data into dashboards and business insights.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn primary-btn">View Projects</a>
+              <a href="#contact" class="btn ghost-btn">Contact Me</a>
+            </div>
+            <div class="hero-tags">
+              <span class="tag">Excel</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Python</span>
+            </div>
+          </div>
+          <div class="hero-aside">
+            <div class="hero-photo-wrapper">
+              <img
+                class="hero-photo"
+                src="images/ragavi.jpg.png"
+                alt="Ragavi Photo"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <h2 class="section-title">About</h2>
+          <p class="section-intro">
+            I am an aspiring Data Analyst passionate about transforming raw data into meaningful
+            insights. I work with SQL, Power BI, Excel, and Python for data cleaning, analysis, and
+            dashboard creation. Through projects such as E-Commerce Sales Analysis, Healthcare
+            Analytics, and E-Learning Performance Analysis, I have developed strong analytical and
+            problem-solving skills.
+          </p>
+        </div>
+      </section>
+
+      <section class="section alt-section" id="skills">
+        <div class="container">
+          <h2 class="section-title">Skills</h2>
+          <div class="about-grid">
+            <div>
+              <h3 class="subheading">Data Visualization &amp; BI Tools</h3>
+              <ul class="chip-list">
+                <li class="chip">Microsoft Excel: Pivot Tables, Power Query, Advanced Formulas</li>
+                <li class="chip">Power BI: Interactive Dashboards, DAX, KPIs, Slicers</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="subheading">Databases &amp; Programming</h3>
+              <ul class="chip-list">
+                <li class="chip">MySQL: Queries, Joins, Aggregations, Window Functions</li>
+                <li class="chip">Python: Data Analysis, Data Cleaning, Automation</li>
+              </ul>
+            </div>
+          </div>
+          <div class="about-grid" style="margin-top: 1.75rem">
+            <div>
+              <h3 class="subheading">Analytics &amp; Reporting</h3>
+              <ul class="chip-list">
+                <li class="chip">Data Cleaning &amp; Transformation</li>
+                <li class="chip">Dashboard Design &amp; Interactive Visualizations</li>
+                <li class="chip">Data Validation &amp; Quality Checks</li>
+                <li class="chip">Report Creation &amp; Business Insights</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="subheading">Soft Skills</h3>
+              <ul class="chip-list">
+                <li class="chip">Communication &amp; Problem-Solving</li>
+                <li class="chip">Time Management &amp; Adaptability</li>
+                <li class="chip">Storytelling with Data</li>
+                <li class="chip">Team Collaboration</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt-section" id="projects">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-intro">
+            Selected data analytics projects that highlight my experience with Excel, Power BI, SQL, and
+            Python.
+          </p>
+          <div class="cards-grid">
+            <article class="card">
+              <div class="card-image">
+                <img
+                  src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80"
+                  alt="Healthcare data and medical analytics context"
+                />
+              </div>
+              <h3 class="card-title">Health Care Analysis</h3>
+              <p class="card-meta">Excel • Data Cleaning • Dashboards</p>
+              <a href="https://github.com/ragaviraj97/health-care" class="btn" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+              </a>
+              <p class="card-body">
+                Cleaned, merged, and transformed healthcare datasets using Excel functions such as INDEX,
+                MATCH, IF, VLOOKUP, and HLOOKUP. Integrated demographic and hospitalization data into a
+                unified dataset and built Pivot Tables, Charts, and interactive dashboards to analyze BMI,
+                diabetes, smoking habits, medical charges, and risk patterns.
+              </p>
+      
+            </article>
+            <article class="card">
+              <div class="card-image">
+                <img
+                  src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80"
+                  alt="E-commerce retail and online sales analytics"
+                />
+              </div>
+              <h3 class="card-title">E-Commerce Sales Performance Analysis</h3>
+              <p class="card-meta">Power BI • DAX • Sales Analytics</p>
+              <a href="https://github.com/ragaviraj97/E-Commerce-sales-analysis" class="btn" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+              </a>
+              <p class="card-body">
+                Developed an end-to-end E-Commerce Sales Analytics dashboard in Power BI to evaluate sales
+                performance, profitability, discounts, product categories, and regional trends. Performed
+                data cleaning and modeling, created DAX measures (Sales, Profit, YTD), and identified
+                high-margin products and seasonal trends to support pricing and business decisions.
+              </p>
+          
+            </article>
+            <article class="card">
+              <div class="card-image">
+                <img
+                  src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+                  alt="Online learning and e-learning platform analytics"
+                />
+              </div>
+              <h3 class="card-title">E-Learning Performance Analysis</h3>
+              <p class="card-meta">SQL • MySQL • Reporting</p>
+              <a href="https://github.com/ragaviraj97/E-Learning-Databade-Analysis/tree/main" class="btn" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+              </a>
+              <p class="card-body">
+                Analyzed e-learning platform data using SQL to evaluate student performance, course
+                engagement, and completion rates. Used joins, aggregations, subqueries, and window
+                functions to generate insights that support improvements in course structure and learner
+                retention.
+              </p>
+            </article>
+            <article class="card">
+              <div class="card-image">
+                <img
+                  src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80"
+                  alt="Supply chain logistics and warehouse operations"
+                />
+              </div>
+              <h3 class="card-title">Supply Chain Analysis</h3>
+              <p class="card-meta">SQL • python • power bi • Reporting</p>
+              <a href="https://github.com/ragaviraj97/supply-chain-management-analysis" class="btn" target="_blank" rel="noopener noreferrer">
+                View on GitHub
+              </a>
+              <p class="card-body">
+                This project focuses on analyzing end-to-end supply chain operations using Python and Power BI to identify inefficiencies, reduce stockouts, and optimize inventory decisions.
+
+                The analysis integrates inventory, demand, supplier, and warehouse data to generate actionable insights that improve operational performance and business outcomes.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="certifications">
+        <div class="container">
+          <h2 class="section-title">Certifications &amp; Courses</h2>
+          <p class="section-intro">
+            Certifications and programs that strengthened my skills in data analysis, visualization,
+            statistics, and applied machine learning.
+          </p>
+          <div class="cert-grid">
+            <div>
+              <h3 class="subheading">Certifications</h3>
+              <ul class="timeline">
+                <li>
+                  <div class="timeline-title">Certification in Data Analysis</div>
+                  <div class="timeline-subtitle">Illinois Tech, US • 2025–2026</div>
+                  <p class="timeline-body">
+                    Focused on data analysis, data visualization, and statistical thinking for real-world
+                    decision-making, with hands-on analytical projects.
+                  </p>
+                </li>
+                <li>
+                  <div class="timeline-title">Certification in Data Analytics</div>
+                  <div class="timeline-subtitle">Entri Elevate • 2025–2026</div>
+                  <p class="timeline-body">
+                    Covered data analysis, data visualization, statistical modeling, and machine learning
+                    algorithms. Developed projects that applied ML and analytics to generate meaningful
+                    business insights.
+                  </p>
+                </li>
+                <li>
+                  <div class="timeline-title">Deloitte Australia Data Analytics Job Simulation</div>
+                  <div class="timeline-subtitle">Deloitte Australia • March–April 2026 • Certificate dated April 2, 2026</div>
+                  <p class="timeline-body">
+                    Successfully completed the Deloitte Australia Job Simulation program, gaining hands-on
+                    experience in data analysis, business problem-solving, and data visualization. Completed
+                    practical tasks across data analysis and forensic technology.
+                  </p>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="subheading">Courses &amp; Projects</h3>
+              <ul class="timeline">
+                <li>
+                  <div class="timeline-title">Applied Data Analytics Projects</div>
+                  <div class="timeline-subtitle">Multiple platforms • 2026</div>
+                  <p class="timeline-body">
+                    Built projects including E-Commerce Sales Analysis, Healthcare Analysis, and
+                    E-Learning Performance Analysis using Excel, Power BI, SQL, and Python.
+                  </p>
+                </li>
+                <li>
+                  <div class="timeline-title">Python for Data Analysis</div>
+                  <div class="timeline-subtitle">Jupyter Notebook • 2026</div>
+                  <p class="timeline-body">
+                    Focused on using Python and libraries like Pandas for data cleaning, automation, and
+                    exploratory data analysis.
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt-section" id="contact">
+        <div class="container">
+          <h2 class="section-title">Contact</h2>
+          <p class="section-intro">
+            I’m open to opportunities, collaborations, and interesting projects. Feel free to reach out
+            through any of the channels below.
+          </p>
+          <div class="contact-grid">
+            <div>
+              <h3 class="subheading">Get in touch</h3>
+              <ul class="contact-list">
+                <li>
+                  <span>Email</span>
+                  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ragavikrish1997@gmail.com" target="_blank">
+                    Contact Me
+                    </a>
+                
+
+                </li>
+                <li>
+                  <span>LinkedIn</span>
+                  <a 
+    href="https://www.linkedin.com/in/ragavi-r-594500351/" 
+    target="_blank" 
+    rel="noopener noreferrer">
+    Visit my LinkedIn Profile
+</a>
+                </li>
+                <li>
+                  <span>GitHub</span>
+                  <a href="https://github.com/ragaviraj97" target="_blank" rel="noopener noreferrer"
+                    >Visit my GitHub</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="subheading">Quick message</h3>
+              <form onsubmit="window.location.href='mailto:ragavikrish1997@gmail.com?subject=Portfolio Message&body=Name: '+document.getElementById('name').value+'%0AEmail: '+document.getElementById('email').value+'%0A%0AMessage: '+document.getElementById('message').value; return false;">
+
+                <div class="form-row">
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" placeholder="Your name" required />
+                </div>
+                <div class="form-row">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                </div>
+                <div class="form-row">
+                  <label for="message">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="How can I help?"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn primary-btn">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> Ragavi R. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
